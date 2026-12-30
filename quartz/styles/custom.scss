@@ -1,0 +1,9 @@
+@use "./variables.scss" as *;
+
+// Ensure inline technical SVG diagrams scale cleanly on mobile and desktop
+article svg[viewBox] {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.25rem auto;
+}
