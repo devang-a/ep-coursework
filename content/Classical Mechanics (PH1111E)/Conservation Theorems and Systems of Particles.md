@@ -14,7 +14,7 @@ status: active
 # Conservation Theorems and Systems of Particles
 
 > [!info] Lecture Alignment
-> Captures **Lecture 2** (*Goldstein §§ 1.1–1.2*, *J. C. Upadhyaya Ch. 2*): how analytical formalisms connect to quantum mechanics, single-particle conservation theorems, conservative forces via Stokes' theorem, 1D potential energy curves, and $N$-particle systems (weak vs. strong Newton's third law).
+> Captures **Lectures 2–3** (*Goldstein §§ 1.1–1.2*, *J. C. Upadhyaya Ch. 2*): how analytical formalisms connect to quantum mechanics, single-particle conservation theorems, conservative forces via Stokes' theorem (with a worked 3D curl test), 1D potential energy curves, and $N$-particle systems (linear momentum, angular momentum under weak vs. strong Newton's third law, and center-of-mass kinetic energy decomposition).
 
 ---
 
@@ -82,6 +82,25 @@ A force $\vec{F}(\vec{r})$ is **conservative** if the work $W_{12} = \int_1^2 \v
 
 > [!tip] Exam Playbook (Highlighted in Class)
 > If an exam gives an explicit force field $\vec{F}(x,y,z)$ and asks **"Is this force conservative?"**, compute $\nabla \times \vec{F}$. If $\nabla \times \vec{F} = \vec{0}$ (on a simply connected domain, with no explicit $t$ or $\vec{v}$ dependence), it is conservative and you can integrate $\vec{F} = -\nabla V$ to find $V(\vec{r})$.
+
+### Worked Example (Lecture 3): Testing a 3D Force Field
+
+**Problem:** Determine whether the force field
+$$\vec{F}(x, y, z) = (2xy + z^2)\hat{i} + x^2\hat{j} + 2xz\hat{k}$$
+is conservative.
+
+**Solution:** Compute the curl determinant:
+$$\nabla \times \vec{F} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \\ 2xy + z^2 & x^2 & 2xz \end{vmatrix}$$
+Expanding component by component:
+- $\hat{i}$: $\dfrac{\partial}{\partial y}(2xz) - \dfrac{\partial}{\partial z}(x^2) = 0 - 0 = 0$
+- $\hat{j}$: $-\left[\dfrac{\partial}{\partial x}(2xz) - \dfrac{\partial}{\partial z}(2xy + z^2)\right] = -(2z - 2z) = 0$
+- $\hat{k}$: $\dfrac{\partial}{\partial x}(x^2) - \dfrac{\partial}{\partial y}(2xy + z^2) = 2x - 2x = 0$
+
+Thus $\nabla \times \vec{F} = \vec{0}$ everywhere on $\mathbb{R}^3$ (simply connected, time- and velocity-independent). By Stokes' theorem, $\oint_C \vec{F}\cdot d\vec{r} = 0$ for every closed loop, so **$\vec{F}$ is conservative**.
+
+- **Associated potential energy (follow-up check):** Integrating $\vec{F} = -\nabla V$ gives
+  $$V(x, y, z) = -(x^2 y + x z^2) + C$$
+  (differentiate $-\nabla V$ to verify all three components match $\vec{F}$).
 
 ### Conservation of Mechanical Energy
 
@@ -156,18 +175,52 @@ $$F(x) = -\frac{dV}{dx}$$
 
 ## 5. Mechanics of a System of $N$ Particles *(Goldstein §1.2)*
 
-For an $N$-particle system, the net force on the $i$-th particle ($i = 1, \dots, N$) splits into the **external force** $\vec{F}_i^{(e)}$ and the sum of **internal forces** $\vec{F}_{ji}$ exerted on particle $i$ by every other particle $j$ ($\vec{F}_{ii} = \vec{0}$):
+Consider $N$ particles of constant masses $m_1, \dots, m_N$ at positions $\vec{r}_1, \dots, \vec{r}_N$ with momenta $\vec{p}_i = m_i \vec{v}_i = m_i \dot{\vec{r}}_i$.
+
+- **Index convention (Goldstein):** $\vec{F}_i^{(e)}$ is the **external force** on particle $i$, and $\vec{F}_{ji}$ is the **internal force exerted *by* particle $j$ *on* particle $i$**.
+- **No self-force ($j \ne i$):** We exclude $j = i$ ($\vec{F}_{ii} = \vec{0}$) because a particle does not exert a Newtonian force on itself. *(Side note from Lecture 3: self-forces do show up later in **electrodynamics** via **radiation reaction**, where an accelerating charge recoils against its own emitted electromagnetic field.)*
+
+### 5.1 Center of Mass & Conservation of Linear Momentum
+
+Newton's second law for the $i$-th particle is:
 $$\dot{\vec{p}}_i = \vec{F}_i^{(e)} + \sum_{\substack{j = 1 \\ j \ne i}}^{N} \vec{F}_{ji}$$
 
-Summing over all $N$ particles gives the equation of motion for the total linear momentum $\vec{P} = \sum_i \vec{p}_i$:
-$$\dot{\vec{P}} = \sum_{i=1}^{N} \vec{F}_i^{(e)} + \sum_{\substack{i, j \\ i \ne j}} \vec{F}_{ji} = \vec{F}^{(e)} + \sum_{\substack{i, j \\ i \ne j}} \vec{F}_{ji}$$
+Summing over all $N$ particles gives the equation of motion for total linear momentum $\vec{P} = \sum_{i=1}^N \vec{p}_i$:
+$$\dot{\vec{P}} = \sum_{i=1}^{N} \vec{F}_i^{(e)} + \sum_{\substack{i, j = 1 \\ j \ne i}}^{N} \vec{F}_{ji} = \vec{F}^{(e)} + \sum_{\substack{i, j \\ j \ne i}} \vec{F}_{ji}$$
 
-Define total mass $M = \sum_i m_i$ and the **Center of Mass (CM)** position:
-$$\vec{R} = \frac{1}{M}\sum_{i=1}^{N} m_i \vec{r}_i \implies \vec{P} = \sum_{i=1}^{N} m_i \dot{\vec{r}}_i = M\dot{\vec{R}}, \qquad \dot{\vec{P}} = M\ddot{\vec{R}}$$
+Every unordered pair $\{i, j\}$ (e.g., particles $2$ and $5$) appears twice in the double sum as $\vec{F}_{25} + \vec{F}_{52}$. By the **weak form of Newton's third law** ($\vec{F}_{ji} = -\vec{F}_{ij}$), every action–reaction pair cancels identically, leaving:
+$$\dot{\vec{P}} = \vec{F}^{(e)}$$
+
+Define total mass $M = \sum_{i=1}^N m_i$ and the **Center of Mass (CM)** position:
+$$\vec{R} = \frac{\sum_{i=1}^{N} m_i \vec{r}_i}{\sum_{i=1}^{N} m_i} = \frac{1}{M}\sum_{i=1}^{N} m_i \vec{r}_i \implies M\vec{R} = \sum_{i=1}^{N} m_i \vec{r}_i$$
+Differentiating with respect to time (constant $m_i$):
+$$\vec{P} = \sum_{i=1}^{N} m_i \dot{\vec{r}}_i = M\dot{\vec{R}}, \qquad M\ddot{\vec{R}} = \dot{\vec{P}} = \vec{F}^{(e)}$$
+
+- **Physical picture:** The center of mass moves exactly like a **single point particle of mass $M$** acted upon solely by the net external force $\vec{F}^{(e)}$.
+- **Conservation theorem:** If $\vec{F}^{(e)} = \vec{0}$, then $\dot{\vec{P}} = \vec{0} \implies \vec{P} = M\dot{\vec{R}} = \text{const}$ (the CM moves at constant velocity regardless of internal interactions).
+
+### 5.2 Conservation of Total Angular Momentum
+
+For particle $i$, the angular momentum about a fixed origin $O$ is $\vec{L}_i = \vec{r}_i \times \vec{p}_i$. Differentiating with respect to time:
+$$\frac{d\vec{L}_i}{dt} = \dot{\vec{r}}_i \times \vec{p}_i + \vec{r}_i \times \dot{\vec{p}}_i = \underbrace{\vec{v}_i \times (m_i \vec{v}_i)}_{\vec{0}} + \vec{r}_i \times \left(\vec{F}_i^{(e)} + \sum_{j \ne i} \vec{F}_{ji}\right)$$
+
+Summing over all $N$ particles gives the rate of change of total angular momentum $\vec{L} = \sum_{i=1}^N \vec{L}_i$:
+$$\frac{d\vec{L}}{dt} = \underbrace{\sum_{i=1}^{N} \vec{r}_i \times \vec{F}_i^{(e)}}_{\vec{N}^{(e)} \text{ (net external torque)}} + \sum_{\substack{i, j \\ j \ne i}} \vec{r}_i \times \vec{F}_{ji}$$
+
+**Pairing the internal torque terms:** Each unordered pair $\{i, j\}$ contributes two terms to the double sum:
+$$\vec{r}_i \times \vec{F}_{ji} + \vec{r}_j \times \vec{F}_{ij}$$
+Substituting the weak third law $\vec{F}_{ij} = -\vec{F}_{ji}$:
+$$\vec{r}_i \times \vec{F}_{ji} - \vec{r}_j \times \vec{F}_{ji} = (\vec{r}_i - \vec{r}_j) \times \vec{F}_{ji} = \vec{r}_{ij} \times \vec{F}_{ji}$$
+where $\vec{r}_{ij} \equiv \vec{r}_i - \vec{r}_j$ is the displacement vector from particle $j$ to particle $i$. Summing over all unordered pairs (or taking $\frac{1}{2}$ of the ordered double sum to avoid double counting):
+$$\frac{d\vec{L}}{dt} = \vec{N}^{(e)} + \frac{1}{2}\sum_{\substack{i, j \\ j \ne i}} (\vec{r}_i - \vec{r}_j) \times \vec{F}_{ji}$$
+
+> [!warning] Rigor Catch — Watch Two Easy Board/Exam Slips
+> 1. **Index direction:** Keep $\vec{F}_{ji}$ = force *by* $j$ *on* $i$ consistent throughout the derivation. If you accidentally write $\vec{r}_i \times \vec{F}_{ij}$ inside $\dot{\vec{L}}_i$, you pair particle $i$'s position with the force acting on particle $j$ instead of particle $i$.
+> 2. **Factor of $\frac{1}{2}$:** When collapsing $\sum_{i \ne j} \vec{r}_i \times \vec{F}_{ji}$ into paired terms $(\vec{r}_i - \vec{r}_j) \times \vec{F}_{ji}$, write either $\sum_{i < j}$ (unordered pairs) or $\frac{1}{2}\sum_{i \ne j}$ (ordered pairs) so each pair is counted once.
 
 ### Weak vs. Strong Form of Newton's Third Law
 
-How much of the internal force sum cancels depends on **which form** of Newton's third law the internal interactions obey:
+Whether the internal torque sum vanishes depends on **which form** of Newton's third law *(Goldstein §1.2)* the internal forces satisfy:
 
 <svg viewBox="0 0 680 232" width="680" height="232" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Side by side comparison of the weak and strong forms of Newton's third law for two interacting particles i and j">
   <defs>
@@ -217,19 +270,81 @@ How much of the internal force sum cancels depends on **which form** of Newton's
 
 | Form of 3rd Law | Mathematical Condition | What Cancels | Resulting System Law |
 | :--- | :--- | :--- | :--- |
-| **Weak Form** | $\vec{F}_{ji} = -\vec{F}_{ij}$ *(equal & opposite, arbitrary line of action)* | Pairwise internal forces: $\sum_{i \ne j} \vec{F}_{ji} = \vec{0}$ | $M\ddot{\vec{R}} = \dot{\vec{P}} = \vec{F}^{(e)}$ $\implies$ **Total $\vec{P}$ conserved** when $\vec{F}^{(e)} = \vec{0}$ |
-| **Strong Form** | $\vec{F}_{ji} = -\vec{F}_{ij}$ **and** $\vec{F}_{ji} \parallel \vec{r}_{ij}$ *(central forces along join line)* | Pairwise internal forces **and** internal torques ($\vec{r}_{ij} \times \vec{F}_{ji} = \vec{0}$) | $\dot{\vec{L}} = \vec{\tau}^{(e)} = \sum_i \vec{r}_i \times \vec{F}_i^{(e)}$ $\implies$ **Total $\vec{L}$ conserved** when $\vec{\tau}^{(e)} = \vec{0}$ |
+| **Weak Form** | $\vec{F}_{ji} = -\vec{F}_{ij}$ *(equal & opposite, arbitrary line of action)* | Pairwise internal forces: $\sum_{i \ne j} \vec{F}_{ji} = \vec{0}$ | $M\ddot{\vec{R}} = \dot{\vec{P}} = \vec{F}^{(e)}$ $\implies$ **Total $\vec{P}$ conserved** when $\vec{F}^{(e)} = \vec{0}$, but **internal couple survives** ($\dot{\vec{L}} \ne \vec{0}$ even if $\vec{N}^{(e)} = \vec{0}$) |
+| **Strong Form** | $\vec{F}_{ji} = -\vec{F}_{ij}$ **and** $\vec{F}_{ji} \parallel \vec{r}_{ij}$ *(collinear / central forces, $\theta = 0$ or $\pi$)* | Pairwise internal forces **and** internal torques ($\vec{r}_{ij} \times \vec{F}_{ji} = \vec{0}$) | $\dot{\vec{L}} = \vec{N}^{(e)} = \sum_i \vec{r}_i \times \vec{F}_i^{(e)}$ $\implies$ **Total $\vec{L}$ conserved** when $\vec{N}^{(e)} = \vec{0}$ |
 
-- **Physical note (Goldstein §1.2):** Gravity and electrostatic forces obey the **strong** form. Magnetic Lorentz forces between moving charges can violate the strong (and even weak) form for the particles alone — total momentum and angular momentum are restored only when the **electromagnetic field's** momentum and angular momentum are included.
+- **Physical intuition (Lecture 3):** Under only the weak third law, equal-and-opposite off-line internal pushes cancel linearly (zero net force, so the CM does not translate), yet form a net **internal couple** that would spin the isolated system with $\vec{N}^{(e)} = \vec{0}$. Only collinear (central) forces eliminate that self-torque.
+- **Electromagnetism caveat (Goldstein §1.2):** Gravity and electrostatic forces obey the **strong** form. Magnetic Lorentz forces between moving charges can violate the strong (and even weak) form for the particles alone — total momentum and angular momentum are restored only when the **electromagnetic field's** momentum and angular momentum are included.
+
+### 5.3 Total Kinetic Energy & Center-of-Mass Decomposition
+
+The total kinetic energy of the $N$-particle system is:
+$$T = \frac{1}{2}\sum_{i=1}^{N} m_i v_i^2 = \frac{1}{2}\sum_{i=1}^{N} m_i (\vec{v}_i \cdot \vec{v}_i)$$
+
+To separate bulk motion of the system as a whole from internal motion of particles *inside* the system, write each particle's position relative to the center of mass $\vec{R}$:
+$$\vec{r}_i = \vec{R} + \vec{r}_i'$$
+
+<svg viewBox="0 0 560 220" width="560" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vector triangle showing particle i position r_i decomposed into center of mass position R plus relative position r_i prime">
+  <defs>
+    <marker id="ct-cm-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"/>
+    </marker>
+    <marker id="ct-cm-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="ct-cm-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="ct-cm-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b82f6"/>
+    </marker>
+  </defs>
+  <path d="M 278 66 C 318 22, 434 18, 474 56 C 512 92, 496 168, 424 184 C 350 200, 268 176, 256 128 C 248 96, 256 84, 278 66 Z" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="458" y="168" text-anchor="middle" font-size="10.5" fill="currentColor" opacity="0.72">N-particle system</text>
+  <circle cx="294" cy="90" r="3" fill="currentColor" opacity="0.32"/>
+  <circle cx="372" cy="154" r="3" fill="currentColor" opacity="0.32"/>
+  <circle cx="458" cy="116" r="3" fill="currentColor" opacity="0.32"/>
+  <circle cx="352" cy="64" r="3" fill="currentColor" opacity="0.32"/>
+  <line x1="64" y1="184" x2="146" y2="184" stroke="currentColor" stroke-width="1.3" opacity="0.55" marker-end="url(#ct-cm-arr)"/>
+  <line x1="64" y1="184" x2="64" y2="112" stroke="currentColor" stroke-width="1.3" opacity="0.55" marker-end="url(#ct-cm-arr)"/>
+  <circle cx="64" cy="184" r="4" fill="currentColor"/>
+  <text x="52" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">O</text>
+  <line x1="64" y1="184" x2="309" y2="124" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#ct-cm-amber)"/>
+  <text x="196" y="172" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f59e0b">R</text>
+  <text x="196" y="185" text-anchor="middle" font-size="9.5" fill="#f59e0b">(CM position)</text>
+  <line x1="324" y1="119" x2="424" y2="70" stroke="#10b981" stroke-width="2.2" marker-end="url(#ct-cm-green)"/>
+  <text x="394" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#10b981">r'<tspan dy="3" font-size="9.5">i</tspan><tspan dy="-3"/></text>
+  <text x="398" y="124" text-anchor="middle" font-size="9.5" fill="#10b981">(relative to CM)</text>
+  <line x1="64" y1="184" x2="423" y2="69" stroke="#3b82f6" stroke-width="2.2" marker-end="url(#ct-cm-blue)"/>
+  <text x="218" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b82f6">r<tspan dy="3" font-size="9.5">i</tspan><tspan dy="-3"> = R + r'</tspan><tspan dy="3" font-size="9.5">i</tspan><tspan dy="-3"/></text>
+  <circle cx="318" cy="122" r="5.5" fill="#f59e0b"/>
+  <text x="314" y="141" text-anchor="middle" font-size="11" font-weight="700" fill="#f59e0b">CM</text>
+  <circle cx="432" cy="66" r="5.5" fill="#3b82f6"/>
+  <text x="444" y="56" text-anchor="start" font-size="11.5" font-weight="700" fill="#3b82f6">i (m<tspan dy="3" font-size="9">i</tspan><tspan dy="-3">)</tspan></text>
+</svg>
+
+Differentiating with respect to time gives the velocity decomposition $\vec{v}_i = \dot{\vec{r}}_i = \dot{\vec{R}} + \dot{\vec{r}}_i'$, so:
+$$\vec{v}_i \cdot \vec{v}_i = \left(\dot{\vec{R}} + \dot{\vec{r}}_i'\right) \cdot \left(\dot{\vec{R}} + \dot{\vec{r}}_i'\right) = \dot{\vec{R}}^2 + 2\,\dot{\vec{R}} \cdot \dot{\vec{r}}_i' + \dot{\vec{r}}_i'^2$$
+
+*(Lecture 3 ended right here at the bell; completing the final two lines from Goldstein §1.2 gives König's theorem:)*
+
+Substituting into $T = \frac{1}{2}\sum_i m_i (\vec{v}_i \cdot \vec{v}_i)$:
+$$T = \frac{1}{2}\left(\sum_{i=1}^{N} m_i\right)\dot{\vec{R}}^2 + \dot{\vec{R}} \cdot \left(\sum_{i=1}^{N} m_i \dot{\vec{r}}_i'\right) + \frac{1}{2}\sum_{i=1}^{N} m_i \dot{\vec{r}}_i'^2$$
+
+By definition of the center of mass, the mass-weighted relative position vanishes identically, so its time derivative vanishes too:
+$$\sum_{i=1}^{N} m_i \vec{r}_i' = \sum_{i=1}^{N} m_i (\vec{r}_i - \vec{R}) = M\vec{R} - M\vec{R} = \vec{0} \implies \sum_{i=1}^{N} m_i \dot{\vec{r}}_i' = \vec{0}$$
+
+Hence the cross term drops out completely, leaving **König's theorem**:
+$$T = \underbrace{\frac{1}{2}M\dot{\vec{R}}^2}_{T_{\text{CM}} \text{ (translation of CM)}} + \underbrace{\frac{1}{2}\sum_{i=1}^{N} m_i \dot{\vec{r}}_i'^2}_{T_{\text{rel}} \text{ (motion about CM)}}$$
 
 > [!warning] Rigor Catch — Total Energy of a System of Particles
 > Unlike linear momentum and angular momentum, **internal forces do NOT cancel in the work–energy theorem** in general: $\vec{F}_{ji} \cdot d\vec{r}_i + \vec{F}_{ij} \cdot d\vec{r}_j = \vec{F}_{ji} \cdot d\vec{r}_{ij} \ne 0$ whenever the separation $r_{ij}$ changes (e.g., two masses connected by a stretching spring). Total mechanical energy is conserved only when **both** external and internal potential energies are included:
 > $$E = T + V_{\text{ext}} + V_{\text{int}} = \text{const}$$
 > Internal work vanishes identically only for a **rigid body**, where every pairwise distance $r_{ij}$ is fixed ($d\vec{r}_{ij} \perp \vec{r}_{ij}$).
 
-### Up Next (Lecture 3 Preview)
+### Up Next (Lecture 4 Preview)
 
-- Full CM decomposition of total angular momentum and total kinetic energy, followed by **Constraints** (holonomic vs. non-holonomic, scleronomic vs. rheonomic, degrees of freedom, and the two difficulties constraints create in Newtonian mechanics).
+- Finishing the CM kinetic energy & work–energy theorem for $N$-particle systems (and CM decomposition of total angular momentum $\vec{L} = \vec{R} \times M\dot{\vec{R}} + \sum_i \vec{r}_i' \times m_i \dot{\vec{r}}_i'$), followed by **Constraints** (holonomic vs. non-holonomic, scleronomic vs. rheonomic, degrees of freedom, and the two difficulties constraints create in Newtonian mechanics).
 
 ---
 

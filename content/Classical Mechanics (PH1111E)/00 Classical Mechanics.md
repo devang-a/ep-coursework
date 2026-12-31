@@ -25,7 +25,7 @@ status: active
 
 - [[Classical Mechanics Terminology and Notation]] — **start here:** Goldstein/Landau symbols ($\dot{q}, \delta, p_i, \{A,B\}, \eta_{\mu\nu}$), Lagrangian, Hamiltonian, normal modes & relativity jargon
 - [[Newtonian Foundations and Reference Frames]] *(Lecture 1: 35-lecture roadmap, Newton's laws, Earth's non-inertial scales, energy vs. force, & relativistic $\gamma - 1$ regimes)*
-- [[Conservation Theorems and Systems of Particles]] *(Lecture 2: classical-to-quantum bridges, single-particle conservation laws, conservative forces & Stokes' theorem, 1D $V(x)$ curves, & weak vs. strong Newton's 3rd law)*
+- [[Conservation Theorems and Systems of Particles]] *(Lectures 2–3: classical-to-quantum bridges, single-particle conservation laws, conservative forces & worked 3D curl test, 1D $V(x)$ curves, $N$-particle $\vec{P}$/$\vec{L}$ derivations under weak vs. strong 3rd law, & CM kinetic energy decomposition)*
 - [[Introduction to Lagrangian Mechanics]] *(SVG visual guide: functionals, stationary action, Feynman's path-integral "why", & worked PYQ problems)*
 
 ## References & Assessment
