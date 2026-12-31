@@ -41,6 +41,7 @@ status: active
 - [[Mathematics II Terminology and Notation]] — **start here:** math shorthand ($\forall, \exists, \iff$), sequences/series/Fourier, ODEs, vector spaces, and eigenvalues jargon
 - [[PYQ & Tutorial Exam Audit]] — `MA1002D` vs `MA1012E` filter, high-frequency NITC exam twists, Tutorial 1–6 topic map, and playlist coverage audit
 - [[Sequences and Series Basics]] — convergence/divergence/oscillation, Cauchy sequences, geometric series proof, $n$-th term divergence test, 4 universal series properties, and standard Maclaurin expansions (Lectures 1–2)
+- [[Positive-Term Series Tests]] — no-oscillation dichotomy, Comparison Test (P1), Limit Comparison Test (P2) & degree heuristic, Cauchy's Integral Test, and $p$-series proof & examples (Lecture 3)
 
 ## Weekly Course Plan (Tentative, 13 Weeks)
 
