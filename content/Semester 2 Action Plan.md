@@ -88,7 +88,7 @@ Complete this before classes start so Week 1–3 lectures make immediate sense:
 
 **Course Hub:** [[00 Mathematics II]] · [[PYQ & Tutorial Exam Audit]]
 **Pre-study before Week 1:** Convergence of sequences/series (ratio, root, comparison tests) + Gaussian elimination on $3 \times 3$ systems.
-**PYQs & Tutorials (NITC CSEA Drive):** [Mathematics 2 Drive Folder](https://drive.google.com/drive/u/0/folders/1Kx3HgM69RkcHIt-UyDJX-eGdew411G_A) (downloaded locally to `EP COURSEWORK REFERENCES/01 Courses/Mathematics II (MA1012E)/`) · [YouTube Playlist (25 videos, PYQ-audited)](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ)
+**PYQs & Tutorials (NITC CSEA Drive):** [Mathematics 2 Drive Folder](https://drive.google.com/drive/u/0/folders/1Kx3HgM69RkcHIt-UyDJX-eGdew411G_A) (downloaded locally to `EP COURSEWORK REFERENCES/01 Courses/Mathematics II (MA1012E)/`) · [YouTube Playlist (30 videos, PYQ-audited)](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ)
 > [!note] PYQ Audit Highlights
 > Don't overlook **1st-order ODEs** (exact, linear/IF, Bernoulli), **Picard–Lindelöf** ($\delta=\min(a,b/M)$), **Cauchy–Euler ODEs**, **Taylor Remainder bounds**, **abstract vector spaces / change-of-basis $P_{C\leftarrow B}$**, **matrix representation $[T]_B^C$**, **quadratic forms**, and **formal 2nd-order ODE proofs** (`Important_DE_results.pdf`). Skip Laplace, Beta/Gamma, and Gram–Schmidt in the older 2021–23 (`MA1002D`) papers.
 

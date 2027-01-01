@@ -11,7 +11,7 @@ status: active
 
 # PYQ & Tutorial Exam Audit — Mathematics II (`MA1012E`)
 
-Audit of all 12 PDFs downloaded from the NITC CSEA Drive into `EP COURSEWORK REFERENCES/01 Courses/Mathematics II (MA1012E)/` against the official `MA1012E` syllabus and the [25-video YouTube playlist](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ).
+Audit of all 12 PDFs downloaded from the NITC CSEA Drive into `EP COURSEWORK REFERENCES/01 Courses/Mathematics II (MA1012E)/` against the official `MA1012E` syllabus and the [30-video YouTube playlist](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ).
 
 ---
 
@@ -52,20 +52,20 @@ Audit of all 12 PDFs downloaded from the NITC CSEA Drive into `EP COURSEWORK REF
 
 ---
 
-## 4. Playlist Gap-Fill Videos Added (Videos #16–#25)
+## 4. Playlist Gap-Fill Videos & Professor Leonard Upgrade
 
-The initial 15-video playlist missed 8 exam-critical blocks from Tutorials 2–6 and `Midsem 2023-24`. All 10 targeted gap-fill videos below have been appended to [NITC S2 — MA1012E Mathematics II](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ):
+The initial 15-video playlist missed 8 exam-critical blocks from Tutorials 2–6 and `Midsem 2023-24`, and the Sequences/Series/Power/Taylor unit was later upgraded to **Professor Leonard's full Calculus 2 Chapter 9 lectures (Lectures 9.1–9.9, Videos #1–#9)** in [NITC S2 — MA1012E Mathematics II](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ):
 
-- **1st-Order Linear ODEs & Integrating Factor:** `gd1FYn86P0c` (22:28) — *Organic Chemistry Tutor*
-- **Bernoulli's Equation & Substitutions:** `BoI_ej-T0V4` (20:03) — *Organic Chemistry Tutor*
-- **Picard–Lindelöf Existence & Uniqueness:** `_WpncZ3RkTg` (12:22) — *Dr. Trefor Bazett*
-- **Cauchy–Euler 2nd-Order ODEs:** `1HKn9IvYiEM` (27:28) — *Dr. Gajendra Purohit*
-- **Taylor's Remainder Estimation Theorem:** `lY0LzJXTgeo` (14:08) — *Organic Chemistry Tutor*
-- **Fourier Series Dirichlet Conditions:** `blS_OImUJ-c` (13:38) — *Neso Academy*
-- **Abstract Vector Spaces (Polynomials, Span, Basis):** `SzZaQnzstfE` (12:50) — *Dr. Trefor Bazett*
-- **Matrix Representation $[T]_B^C$ & Change of Basis:** `CeqNHmkLn2w` (17:54) — *Dr. Gajendra Purohit*
-- **Quadratic Forms, Principal Axes & Definiteness:** `tM3TQRRybO0` (23:23) — *Pradeep Giri Academy*
-- **Symmetric & Orthogonal Matrices / Real Eigenvalues:** `ZTNniGvY5IQ` (15:55) — *MIT OpenCourseWare*
+- **Sequences, Convergence Tests, Power & Taylor Series + Taylor Remainder Bounds (Videos #1–#9):** Professor Leonard *Calculus 2 Lectures 9.1–9.9* (`FoNLQvf4NUs`, `DGcWMdW-72M`, `8jPpNK4GIVs`, `ei8WKMAHky0`, `BhYPrQHDrjk`, `g4iZJOwMkjU`, `TGD-TP1c7i4`, `3VHol7eosLA`, `RbreIk02B3c`) — *Lecture 9.9 covers Taylor polynomial approximation & Lagrange error bounds*
+- **1st-Order Linear ODEs & Integrating Factor (Video #22):** `gd1FYn86P0c` (22:28) — *Organic Chemistry Tutor*
+- **Bernoulli's Equation & Substitutions (Video #23):** `BoI_ej-T0V4` (20:03) — *Organic Chemistry Tutor*
+- **Picard–Lindelöf Existence & Uniqueness (Video #24):** `_WpncZ3RkTg` (12:22) — *Dr. Trefor Bazett*
+- **Cauchy–Euler 2nd-Order ODEs (Video #25):** `1HKn9IvYiEM` (27:28) — *Dr. Gajendra Purohit*
+- **Fourier Series Dirichlet Conditions (Video #26):** `blS_OImUJ-c` (13:38) — *Neso Academy*
+- **Abstract Vector Spaces (Polynomials, Span, Basis) (Video #27):** `SzZaQnzstfE` (12:50) — *Dr. Trefor Bazett*
+- **Matrix Representation $[T]_B^C$ & Change of Basis (Video #28):** `CeqNHmkLn2w` (17:54) — *Dr. Gajendra Purohit*
+- **Quadratic Forms, Principal Axes & Definiteness (Video #29):** `tM3TQRRybO0` (23:23) — *Pradeep Giri Academy*
+- **Symmetric & Orthogonal Matrices / Real Eigenvalues (Video #30):** `ZTNniGvY5IQ` (15:55) — *MIT OpenCourseWare*
 
 > [!tip] Continue Reading (MA1012E Mathematics II)
 > **Next Up →** [[00 Mathematics II|Back to Mathematics II Index →]] · [[Semester 2 YouTube Playlists|YouTube Playlists]]

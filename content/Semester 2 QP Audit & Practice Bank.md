@@ -29,7 +29,7 @@ Audit of the **22 Winter 2025–2026 NITC EP Semester 2 question paper pages** (
 | **`MS1001E` Prof. Communication** | End-Sem Exam | 23-04-2026 | 40 | 4/4 | [[Professional Communication (MS1001E)/PYQ - End-Sem 2025-26\|End-Sem 2025-26]] | [Endsem_2025-26.pdf](file:///Users/devangagarwal/Downloads/Important%20Documents/NITC%20EP/EP%20COURSEWORK%20REFERENCES/01%20Courses/Professional%20Communication%20(MS1001E)/Endsem_2025-26.pdf) |
 
 > [!note] Not in this batch of 22 images
-> - **`MA1012E` Mathematics II** — already PYQ-audited separately in [[PYQ & Tutorial Exam Audit]] (25-video playlist).
+> - **`MA1012E` Mathematics II** — already PYQ-audited separately in [[PYQ & Tutorial Exam Audit]] (30-video playlist).
 > - **`PH1112E` Analog Electronics End-Sem** — only the Mid-Sem (30 marks) is in this set, though its printed CO table confirms End-Sem scope (555 timers, oscillators, active filters, special diodes, FET/MOSFET/SCR).
 > - **`PH1192E` & `PH1193E`** — practical labs (no written papers here).
 

@@ -19,7 +19,7 @@ Curated, right-sized YouTube playlists for all **7 Semester 2 courses** — mapp
 | :--- | :---: | :---: | :---: | :--- |
 | **PH1113E — Electromagnetics** | 3 cr · PC | 22 | 6h 26m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLR9RUaHoy9wY) |
 | **PH1111E — Classical Mechanics** | 3 cr · PC | 17 | 9h 39m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLV1HaiUjHoqk) |
-| **MA1012E — Mathematics II** | 3 cr · IC | 25 | 7h 52m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ) |
+| **MA1012E — Mathematics II** | 3 cr · IC | 30 | 24h 13m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ) |
 | **PH1112E — Analog Electronics** | 3 cr · PC | 29 | 6h 13m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLVatY3DtMrRo) |
 | **PH1192E — Electronics Lab-I** | 2 cr · PC | 9 | 1h 21m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLDqOsk74xSzo) |
 | **PH1193E — Electromagnetics Simulations Lab** | 2 cr · PC | 8 | 4h 55m | [Play Full Playlist](https://www.youtube.com/playlist?list=PLMg7xxsRnFL8) |
@@ -78,36 +78,44 @@ Curated, right-sized YouTube playlists for all **7 Semester 2 courses** — mapp
 - [ ] **16. Proving Canonical Transformations & Generating Functions** (`56:36`) — [Generating Function of a Canonical Transformation | Examples and the Big Picture](https://www.youtube.com/watch?v=fpfpqGF-PMA) · *Dr. Shane Ross* *(QP gap-fill)*
 - [ ] **17. Angular Momentum Conservation & Poisson Brackets** (`27:51`) — [The Angular Momenta and Poisson Bracket | Classical Mechanics](https://www.youtube.com/watch?v=wk_4JxG43rY) · *Pankaj Physics Gulati* *(QP gap-fill)*
 
-## MA1012E — Mathematics II *(3 cr · IC · 25 videos · 7h 52m · PYQ-Audited)*
+## MA1012E — Mathematics II *(3 cr · IC · 30 videos · 24h 13m · PYQ-Audited)*
 
-**1-Click Queue:** [Play Full Playlist on YouTube](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ)
-**Scope:** Covers Sequences/Series, Power & Taylor Series, Fourier & Half-Range Series, 2nd-Order ODEs (Wronskian, Undetermined Coeffs, Variation of Parameters), Linear Algebra, Rank-Nullity, Eigenvalues, Cayley-Hamilton, Diagonalization & ODE Systems.
+**1-Click Queue:** [Play Full Playlist on YouTube](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ) *(all 30 videos live on YouTube — Videos 1–9 are Professor Leonard's full Calculus 2 Ch. 9 Sequences & Series lectures)*
+**Scope:** Covers Sequences, Infinite Series & Convergence Tests, Power & Taylor/Maclaurin Series (with Taylor Polynomials & Remainder Bounds), Fourier & Half-Range Series, 1st/2nd-Order ODEs (Picard–Lindelöf, Wronskian, Cauchy–Euler, Undetermined Coeffs, Variation of Parameters), Linear Algebra, Rank-Nullity, Eigenvalues, Cayley-Hamilton, Quadratic Forms, Diagonalization & ODE Systems.
 
-- [ ] **1. Sequences & Series Convergence Tests** (`12:13`) — [Choosing Which Convergence Test to Apply to 8 Series](https://www.youtube.com/watch?v=0wefqjpQyKM) · *Dr. Trefor Bazett*
-- [ ] **2. Power Series & Radius of Convergence** (`19:26`) — [Infinite Series - Power Series for Convergence of Infinite Series – By Gp sir](https://www.youtube.com/watch?v=oTGB5lz924k) · *Dr.Gajendra Purohit*
-- [ ] **3. Taylor Series Intuition** (`22:20`) — [Taylor series – Chapter 11, Essence of calculus](https://www.youtube.com/watch?v=3d6DsjIBzJ4) · *3Blue1Brown*
-- [ ] **4. Fourier Series Concept & Examples** (`27:48`) — [Fourier Series 2.0 – Overview, Concept and Example by GP Sir](https://www.youtube.com/watch?v=CDeT2yV_CbM) · *Dr.Gajendra Purohit*
-- [ ] **5. Half-Range Fourier Sine & Cosine Series** (`18:07`) — [Half Range Fourier Sine and Cosine Series Example – Lecture II by GP Sir](https://www.youtube.com/watch?v=Sq2FhCxcyI8) · *Dr.Gajendra Purohit*
-- [ ] **6. 2nd-Order ODEs: Wronskian & Independence** (`13:03`) — [Differential Equation - Wronskian – linearly independent & Dependent Solution   – Abel's Formula](https://www.youtube.com/watch?v=B4X6u51AMPM) · *Dr.Gajendra Purohit*
-- [ ] **7. Method of Undetermined Coefficients** (`12:44`) — [Undetermined Coefficients: Solving non-homogeneous ODEs](https://www.youtube.com/watch?v=AgyeJEO2a-k) · *Dr. Trefor Bazett*
-- [ ] **8. Variation of Parameters** (`17:26`) — [Variation of Parameter Method - Second Order Differential Equation – Gp](https://www.youtube.com/watch?v=jiQ2sX5wGwM) · *Dr.Gajendra Purohit*
-- [ ] **9. Gaussian Elimination & Row Echelon Form** (`18:40`) — [Gaussian Elimination & Row Echelon Form](https://www.youtube.com/watch?v=eDb6iugi6Uk) · *The Organic Chemistry Tutor*
-- [ ] **10. Column Space, Null Space & Vector Spaces** (`12:09`) — [Inverse matrices, column space and null space – Chapter 7, Essence of linear algebra](https://www.youtube.com/watch?v=uQhTuRlWMxw) · *3Blue1Brown*
-- [ ] **11. Linear Transformations, Kernel, Range & Rank-Nullity** (`22:45`) — [Linear Transformation Kernel and Range Space – Linear Algebra – Concept & Examples By GP Sir](https://www.youtube.com/watch?v=ImoKUiapTsQ) · *Dr.Gajendra Purohit*
-- [ ] **12. Eigenvalues & Eigenvectors** (`17:16`) — [Eigenvectors and eigenvalues – Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) · *3Blue1Brown*
-- [ ] **13. Cayley-Hamilton Theorem** (`31:24`) — [Cayley Hamilton Theorem – Short Trick to Find Inverse of Matrices](https://www.youtube.com/watch?v=ZOHMCsdDti0) · *Dr.Gajendra Purohit*
-- [ ] **14. Diagonalization & Symmetric Matrices** (`22:59`) — [Diagonalization – Eigenvalues, Eigenvectors with Concept of Diagonalization  – Matrices](https://www.youtube.com/watch?v=DtNbBPfDoL8) · *Dr.Gajendra Purohit*
-- [ ] **15. Eigenvalue Method for Systems of Linear ODEs** (`24:37`) — [Systems of Differential Equations // Part 1: Linear Systems and the Eigenvalue Method](https://www.youtube.com/watch?v=aTMNQtzU0rU) · *Dr. Trefor Bazett*
-- [ ] **16. 1st-Order Linear ODEs & Integrating Factor** (`22:28`) — [First Order Linear Differential Equations](https://www.youtube.com/watch?v=gd1FYn86P0c) · *The Organic Chemistry Tutor*
-- [ ] **17. Bernoulli's Equation & Substitutions** (`20:03`) — [Bernoulli's Equation For Differential Equations](https://www.youtube.com/watch?v=BoI_ej-T0V4) · *The Organic Chemistry Tutor*
-- [ ] **18. Picard–Lindelöf Existence & Uniqueness Theorem** (`12:22`) — [The Big Theorem of Differential Equations: Existence & Uniqueness](https://www.youtube.com/watch?v=_WpncZ3RkTg) · *Dr. Trefor Bazett*
-- [ ] **19. Cauchy–Euler 2nd-Order Differential Equations** (`27:28`) — [Homogeneous cauchy-euler Second Order Differential Equations By GP Sir](https://www.youtube.com/watch?v=1HKn9IvYiEM) · *Dr.Gajendra Purohit*
-- [ ] **20. Taylor's Remainder Estimation Theorem & Error Bounds** (`14:08`) — [Taylor's Remainder Theorem](https://www.youtube.com/watch?v=lY0LzJXTgeo) · *The Organic Chemistry Tutor*
-- [ ] **21. Fourier Series Dirichlet Conditions & Jump Discontinuities** (`13:38`) — [Conditions for Existence of Fourier Series (Dirichlet Conditions)](https://www.youtube.com/watch?v=blS_OImUJ-c) · *Neso Academy*
-- [ ] **22. Abstract Vector Spaces (Polynomials): Span, LI & Basis** (`12:50`) — [The Vector Space of Polynomials: Span, Linear Independence, and Basis](https://www.youtube.com/watch?v=SzZaQnzstfE) · *Dr. Trefor Bazett*
-- [ ] **23. Matrix Representation $[T]_B^C$ & Change of Basis** (`17:54`) — [Linear Algebra – Matrix Representation of Linear Transformation by GP Sir](https://www.youtube.com/watch?v=CeqNHmkLn2w) · *Dr.Gajendra Purohit*
-- [ ] **24. Quadratic Forms, Principal Axes & Definiteness** (`23:23`) — [QUADRATRIC FORM – ONE SHOT – ENGINEERING MATHEMATICS](https://www.youtube.com/watch?v=tM3TQRRybO0) · *Pradeep Giri Academy*
-- [ ] **25. Symmetric & Orthogonal Matrices / Real Eigenvalues** (`15:55`) — [Symmetric Matrices, Real Eigenvalues, Orthogonal Eigenvectors](https://www.youtube.com/watch?v=ZTNniGvY5IQ) · *MIT OpenCourseWare*
+*Unit 1a — Sequences, Series, Convergence Tests, Power & Taylor Series (Professor Leonard — Calculus 2 Ch. 9)*
+- [ ] **1. Convergence & Divergence of Sequences (Lec 9.1)** (`2:27:29`) — [Calculus 2 Lecture 9.1: Convergence and Divergence of Sequences](https://www.youtube.com/watch?v=FoNLQvf4NUs) · *Professor Leonard*
+- [ ] **2. Series, Geometric, Harmonic & Divergence Test (Lec 9.2)** (`2:01:40`) — [Calculus 2 Lecture 9.2: Series, Geometric Series, Harmonic Series, and Divergence Test](https://www.youtube.com/watch?v=DGcWMdW-72M) · *Professor Leonard*
+- [ ] **3. Integral Test & $p$-Series (Lec 9.3)** (`1:11:52`) — [Calculus 2 Lecture 9.3: Using the Integral Test for Convergence/Divergence of Series, P-Series](https://www.youtube.com/watch?v=8jPpNK4GIVs) · *Professor Leonard*
+- [ ] **4. Comparison Test & Limit Comparison Test (Lec 9.4)** (`1:34:42`) — [Calculus 2 Lecture 9.4: The Comparison Test for Series and The Limit Comparison Test](https://www.youtube.com/watch?v=ei8WKMAHky0) · *Professor Leonard*
+- [ ] **5. Alternating Series Test & Error of Sums (Lec 9.5)** (`1:19:45`) — [Calculus 2 Lecture 9.5: Showing Convergence With the Alternating Series Test, Finding Error of Sums](https://www.youtube.com/watch?v=BhYPrQHDrjk) · *Professor Leonard*
+- [ ] **6. Absolute Convergence, Ratio Test & Root Test (Lec 9.6)** (`1:46:22`) — [Calculus 2 Lecture 9.6: Absolute Convergence, Ratio Test and Root Test For Series](https://www.youtube.com/watch?v=g4iZJOwMkjU) · *Professor Leonard*
+- [ ] **7. Power Series, Calculus & Interval/Radius of Convergence (Lec 9.7)** (`2:29:49`) — [Calculus 2 Lecture 9.7: Power Series, Calculus of Power Series, Ratio Test for Int. of Convergence](https://www.youtube.com/watch?v=TGD-TP1c7i4) · *Professor Leonard*
+- [ ] **8. Taylor Series & Maclaurin Series (Lec 9.8)** (`3:01:45`) — [Calculus 2 Lecture 9.8: Representation of Functions by Taylor Series and Maclauren Series](https://www.youtube.com/watch?v=3VHol7eosLA) · *Professor Leonard*
+- [ ] **9. Taylor Polynomials & Remainder/Error Approximation (Lec 9.9)** (`1:34:10`) — [Calculus 2 Lecture 9.9: Approximation of Functions by Taylor Polynomials](https://www.youtube.com/watch?v=RbreIk02B3c) · *Professor Leonard*
+
+*Unit 1b–4 — Fourier Series, ODEs, Vector Spaces, Eigenvalues & Systems*
+- [ ] **10. Fourier Series Concept & Examples** (`27:48`) — [Fourier Series 2.0 – Overview, Concept and Example by GP Sir](https://www.youtube.com/watch?v=CDeT2yV_CbM) · *Dr.Gajendra Purohit*
+- [ ] **11. Half-Range Fourier Sine & Cosine Series** (`18:07`) — [Half Range Fourier Sine and Cosine Series Example – Lecture II by GP Sir](https://www.youtube.com/watch?v=Sq2FhCxcyI8) · *Dr.Gajendra Purohit*
+- [ ] **12. 2nd-Order ODEs: Wronskian & Independence** (`13:03`) — [Differential Equation - Wronskian – linearly independent & Dependent Solution   – Abel's Formula](https://www.youtube.com/watch?v=B4X6u51AMPM) · *Dr.Gajendra Purohit*
+- [ ] **13. Method of Undetermined Coefficients** (`12:44`) — [Undetermined Coefficients: Solving non-homogeneous ODEs](https://www.youtube.com/watch?v=AgyeJEO2a-k) · *Dr. Trefor Bazett*
+- [ ] **14. Variation of Parameters** (`17:26`) — [Variation of Parameter Method - Second Order Differential Equation – Gp](https://www.youtube.com/watch?v=jiQ2sX5wGwM) · *Dr.Gajendra Purohit*
+- [ ] **15. Gaussian Elimination & Row Echelon Form** (`18:40`) — [Gaussian Elimination & Row Echelon Form](https://www.youtube.com/watch?v=eDb6iugi6Uk) · *The Organic Chemistry Tutor*
+- [ ] **16. Column Space, Null Space & Vector Spaces** (`12:09`) — [Inverse matrices, column space and null space – Chapter 7, Essence of linear algebra](https://www.youtube.com/watch?v=uQhTuRlWMxw) · *3Blue1Brown*
+- [ ] **17. Linear Transformations, Kernel, Range & Rank-Nullity** (`22:45`) — [Linear Transformation Kernel and Range Space – Linear Algebra – Concept & Examples By GP Sir](https://www.youtube.com/watch?v=ImoKUiapTsQ) · *Dr.Gajendra Purohit*
+- [ ] **18. Eigenvalues & Eigenvectors** (`17:16`) — [Eigenvectors and eigenvalues – Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) · *3Blue1Brown*
+- [ ] **19. Cayley-Hamilton Theorem** (`31:24`) — [Cayley Hamilton Theorem – Short Trick to Find Inverse of Matrices](https://www.youtube.com/watch?v=ZOHMCsdDti0) · *Dr.Gajendra Purohit*
+- [ ] **20. Diagonalization & Symmetric Matrices** (`22:59`) — [Diagonalization – Eigenvalues, Eigenvectors with Concept of Diagonalization  – Matrices](https://www.youtube.com/watch?v=DtNbBPfDoL8) · *Dr.Gajendra Purohit*
+- [ ] **21. Eigenvalue Method for Systems of Linear ODEs** (`24:37`) — [Systems of Differential Equations // Part 1: Linear Systems and the Eigenvalue Method](https://www.youtube.com/watch?v=aTMNQtzU0rU) · *Dr. Trefor Bazett*
+- [ ] **22. 1st-Order Linear ODEs & Integrating Factor** (`22:28`) — [First Order Linear Differential Equations](https://www.youtube.com/watch?v=gd1FYn86P0c) · *The Organic Chemistry Tutor*
+- [ ] **23. Bernoulli's Equation & Substitutions** (`20:03`) — [Bernoulli's Equation For Differential Equations](https://www.youtube.com/watch?v=BoI_ej-T0V4) · *The Organic Chemistry Tutor*
+- [ ] **24. Picard–Lindelöf Existence & Uniqueness Theorem** (`12:22`) — [The Big Theorem of Differential Equations: Existence & Uniqueness](https://www.youtube.com/watch?v=_WpncZ3RkTg) · *Dr. Trefor Bazett*
+- [ ] **25. Cauchy–Euler 2nd-Order Differential Equations** (`27:28`) — [Homogeneous cauchy-euler Second Order Differential Equations By GP Sir](https://www.youtube.com/watch?v=1HKn9IvYiEM) · *Dr.Gajendra Purohit*
+- [ ] **26. Fourier Series Dirichlet Conditions & Jump Discontinuities** (`13:38`) — [Conditions for Existence of Fourier Series (Dirichlet Conditions)](https://www.youtube.com/watch?v=blS_OImUJ-c) · *Neso Academy*
+- [ ] **27. Abstract Vector Spaces (Polynomials): Span, LI & Basis** (`12:50`) — [The Vector Space of Polynomials: Span, Linear Independence, and Basis](https://www.youtube.com/watch?v=SzZaQnzstfE) · *Dr. Trefor Bazett*
+- [ ] **28. Matrix Representation $[T]_B^C$ & Change of Basis** (`17:54`) — [Linear Algebra – Matrix Representation of Linear Transformation by GP Sir](https://www.youtube.com/watch?v=CeqNHmkLn2w) · *Dr.Gajendra Purohit*
+- [ ] **29. Quadratic Forms, Principal Axes & Definiteness** (`23:23`) — [QUADRATRIC FORM – ONE SHOT – ENGINEERING MATHEMATICS](https://www.youtube.com/watch?v=tM3TQRRybO0) · *Pradeep Giri Academy*
+- [ ] **30. Symmetric & Orthogonal Matrices / Real Eigenvalues** (`15:55`) — [Symmetric Matrices, Real Eigenvalues, Orthogonal Eigenvectors](https://www.youtube.com/watch?v=ZTNniGvY5IQ) · *MIT OpenCourseWare*
 
 ## PH1112E — Analog Electronics *(3 cr · PC · 29 videos · 6h 13m · QP-Audited)*
 

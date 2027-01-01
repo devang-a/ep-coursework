@@ -30,7 +30,7 @@ status: active
 
 ## Quick Links
 
-- **YouTube Playlist (25 videos, ~7h 53m, End-Sem Audited):** [NITC S2 — MA1012E Mathematics II](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ)
+- **YouTube Playlist (30 videos, ~24h 13m, End-Sem Audited):** [NITC S2 — MA1012E Mathematics II](https://www.youtube.com/playlist?list=PLN7lwrxi_8zQ) *(Videos 1–9: Professor Leonard Calculus 2 Ch. 9 Sequences & Series)*
 - **NITC CSEA Drive Folder:** [Mathematics 2 Drive](https://drive.google.com/drive/u/0/folders/1Kx3HgM69RkcHIt-UyDJX-eGdew411G_A)
 - **Local Downloaded PYQs & Tutorials:** `NITC EP/EP COURSEWORK REFERENCES/01 Courses/Mathematics II (MA1012E)/`
   - `Midsem_2023-24.pdf`, `Important_DE_results.pdf`, `Tutorials/Tutorial_1`–`6_2023-24.pdf` *(exact `MA1012E` 2023 curriculum)*
